@@ -1,0 +1,5 @@
+*.pem
+*.key
+*.csv
+resources.json
+.env
